@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate | Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout">
+    <aside class="sidebar">
+        <h2 class="logo">StudyMate<span>.</span></h2>
+        <p class="side-caption">STUDENT WORKSPACE</p>
+        <nav>
+            <a class="active" href="index.html">Dashboard</a>
+            <a href="tasks.html">My Tasks</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="notes.html">Notes & Reminders</a>
+        </nav>
+        <p class="sidebar-bottom">Plan better. Learn better.</p>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">YOUR STUDY SPACE</p>
+                <h1>Dashboard</h1>
+            </div>
+            <a class="button" href="tasks.html">+ Add a task</a>
+        </header>
+
+        <section class="welcome-card">
+            <div>
+                <p class="eyebrow light">WELCOME TO STUDYMATE</p>
+                <h2>Make today count.</h2>
+                <p>Organize your studies and stay focused.</p>
+            </div>
+            <div class="welcome-mark">SM</div>
+        </section>
+
+        <section class="stats-grid">
+            <article class="stat-card">
+                <p>Total Tasks</p>
+                <h2 id="totalTasks">0</h2>
+            </article>
+            <article class="stat-card">
+                <p>Completed</p>
+                <h2 id="completedTasks">0</h2>
+            </article>
+            <article class="stat-card">
+                <p>Pending</p>
+                <h2 id="pendingTasks">0</h2>
+            </article>
+            <article class="stat-card">
+                <p>Subjects</p>
+                <h2 id="totalSubjects">0</h2>
+            </article>
+        </section>
+
+        <section class="content-card">
+            <div class="section-heading">
+                <h2>Study Progress</h2>
+                <strong id="progressText">0%</strong>
+            </div>
+            <div class="progress-track">
+                <div id="progressBar" class="progress-fill"></div>
+            </div>
+            <p class="muted">Based on your completed tasks.</p>
+        </section>
+
+        <section class="content-card">
+            <div class="section-heading">
+                <h2>Recent Tasks</h2>
+                <a class="text-link" href="tasks.html">View all</a>
+            </div>
+            <div id="recentTasks" class="task-list"></div>
+        </section>
+        <footer>StudyMate | Student Study Planner</footer>
+    </main>
+</div>
+<script src="js/common.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

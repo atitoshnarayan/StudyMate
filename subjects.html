@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate | Subjects</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout">
+    <aside class="sidebar">
+        <h2 class="logo">StudyMate<span>.</span></h2>
+        <p class="side-caption">STUDENT WORKSPACE</p>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="tasks.html">My Tasks</a>
+            <a class="active" href="subjects.html">Subjects</a>
+            <a href="notes.html">Notes & Reminders</a>
+        </nav>
+        <p class="sidebar-bottom">Plan better. Learn better.</p>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">ORGANIZE YOUR LEARNING</p>
+                <h1>Subjects</h1>
+                <p class="muted">Manage your academic subjects.</p>
+            </div>
+        </header>
+
+        <section class="content-card">
+            <h2>Add a Subject</h2>
+            <form id="subjectForm" class="inline-form">
+                <div class="grow">
+                    <label>Subject Name</label>
+                    <input id="subjectName" type="text" placeholder="Enter subject name" required>
+                </div>
+                <button class="button" type="submit">Add Subject</button>
+            </form>
+        </section>
+
+        <section class="content-card">
+            <div class="section-heading">
+                <h2>My Subjects</h2>
+                <span id="subjectCount" class="muted">0 subjects</span>
+            </div>
+            <div id="subjectList" class="subject-grid"></div>
+        </section>
+        <footer>StudyMate | Student Study Planner</footer>
+    </main>
+</div>
+<script src="js/common.js"></script>
+<script src="js/subjects.js"></script>
+</body>
+</html>

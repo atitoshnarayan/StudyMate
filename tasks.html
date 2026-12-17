@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate | Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout">
+    <aside class="sidebar">
+        <h2 class="logo">StudyMate<span>.</span></h2>
+        <p class="side-caption">STUDENT WORKSPACE</p>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a class="active" href="tasks.html">My Tasks</a>
+            <a href="subjects.html">Subjects</a>
+            <a href="notes.html">Notes & Reminders</a>
+        </nav>
+        <p class="sidebar-bottom">Plan better. Learn better.</p>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">PLAN YOUR WORK</p>
+                <h1>My Tasks</h1>
+                <p class="muted">Manage your daily study activities.</p>
+            </div>
+        </header>
+
+        <section class="content-card">
+            <h2 id="formHeading">Add a New Task</h2>
+            <form id="taskForm">
+                <label>Task Title</label>
+                <input id="taskTitle" type="text" placeholder="Enter task name" required>
+
+                <div class="form-grid">
+                    <div>
+                        <label>Subject</label>
+                        <select id="taskSubject"></select>
+                    </div>
+                    <div>
+                        <label>Priority</label>
+                        <select id="taskPriority">
+                            <option>Low</option>
+                            <option selected>Medium</option>
+                            <option>High</option>
+                        </select>
+                    </div>
+                </div>
+
+                <label>Due Date</label>
+                <input id="taskDate" type="date">
+
+                <div class="button-row">
+                    <button class="button" type="submit" id="saveTaskButton">Add Task</button>
+                    <button class="button secondary hidden" type="button" id="cancelEditButton">Cancel</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="content-card">
+            <div class="section-heading">
+                <h2>All Tasks</h2>
+                <select id="taskFilter" class="filter-select">
+                    <option value="All">All Tasks</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Completed">Completed</option>
+                </select>
+            </div>
+            <div id="taskList" class="task-list"></div>
+        </section>
+        <footer>StudyMate | Student Study Planner</footer>
+    </main>
+</div>
+<script src="js/common.js"></script>
+<script src="js/tasks.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate | Notes</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout">
+    <aside class="sidebar">
+        <h2 class="logo">StudyMate<span>.</span></h2>
+        <p class="side-caption">STUDENT WORKSPACE</p>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="tasks.html">My Tasks</a>
+            <a href="subjects.html">Subjects</a>
+            <a class="active" href="notes.html">Notes & Reminders</a>
+        </nav>
+        <p class="sidebar-bottom">Plan better. Learn better.</p>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">SAVE IMPORTANT INFORMATION</p>
+                <h1>Notes & Reminders</h1>
+                <p class="muted">Keep your important study notes in one place.</p>
+            </div>
+        </header>
+
+        <section class="content-card">
+            <h2 id="noteFormHeading">Create a Note</h2>
+            <form id="noteForm">
+                <label>Note Title</label>
+                <input id="noteTitle" type="text" placeholder="Enter note title" required>
+
+                <label>Your Note</label>
+                <textarea id="noteText" rows="5" placeholder="Write your notes here..." required></textarea>
+
+                <div class="button-row">
+                    <button class="button" type="submit" id="saveNoteButton">Save Note</button>
+                    <button class="button secondary hidden" type="button" id="cancelNoteEdit">Cancel</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="content-card">
+            <div class="section-heading">
+                <h2>My Notes</h2>
+                <span id="noteCount" class="muted">0 notes</span>
+            </div>
+            <div id="noteList" class="note-grid"></div>
+        </section>
+        <footer>StudyMate | Student Study Planner</footer>
+    </main>
+</div>
+<script src="js/common.js"></script>
+<script src="js/notes.js"></script>
+</body>
+</html>
